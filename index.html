@@ -516,25 +516,37 @@
 
         <div class="contact-container">
 
-            <form>
+           <form action="https://formsubmit.co/ts127686@gmail.com" method="POST">
 
-                <input type="text"
-                    placeholder="Your Name">
+    <input type="text"
+           name="name"
+           placeholder="Your Name"
+           required>
 
-                <input type="email"
-                    placeholder="Your Email">
+    <input type="email"
+           name="email"
+           placeholder="Your Email"
+           required>
 
-                <textarea rows="6"
-                    placeholder="Your Message"></textarea>
+    <textarea name="message"
+              rows="6"
+              placeholder="Your Message"
+              required></textarea>
 
-                <button type="submit"
-                    class="btn">
+    <input type="hidden" name="_subject" value="New Portfolio Contact!">
 
-                    Send Message
+    <input type="hidden" name="_captcha" value="false">
 
-                </button>
+    <input type="hidden"
+           name="_next"
+           value="https://ts127686-ui.github.io/portfolio/">
 
-            </form>
+    <button type="submit" class="btn">
+        Send Message
+    </button>
+
+</form>
+             
 
         </div>
 
