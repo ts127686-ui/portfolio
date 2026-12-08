@@ -1,8 +1,9 @@
 const words = [
     "B.Tech IT Student",
     "Frontend Developer",
+    "Java Backend Developer"
     "UI Enthusiast",
-    "Java Learner"
+    "Flutter App Developer"
 ];
 
 let wordIndex = 0;
