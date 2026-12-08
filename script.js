@@ -1,7 +1,7 @@
 const words = [
     "B.Tech IT Student",
     "Frontend Developer",
-    "Java Backend Developer"
+    "Java Backend Developer",
     "UI Enthusiast",
     "Flutter App Developer"
 ];
